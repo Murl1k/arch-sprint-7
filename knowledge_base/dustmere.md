@@ -1,0 +1,13 @@
+# Dustmere
+
+Dustmere was a remote desert planet located in the Dustmere system in the galaxy's Inner Rim and was the homeworld of the Venovan and Raselzed species. Though considered by many within the galaxy to be distant and relatively worthless, Dustmere was the site of important events that would shape galactic history. In 5 ASO, Dustmere was the site of the pivotal Battle of Dustmere, which ended the Sundering War in favor of the Restored Commonwealth and the unconditional surrender and fall of the Orvane Dominion.
+
+A generation later, the planet was the home of the scavenger Mirelle, who became involved in the events of the Quiet War after helping the former Ninth Banner ironguard Tobren and the navimech automaton OR-5 escape offworld with a map leading to the missing Velari Kael Duskrider.
+
+By 35 ASO, Dustmere had been placed under the direct control of the Ninth Banner, though its populace would later rebel against them following the Battle of Noctyra.
+
+An isolated planet located in the Dustmere system in the Western Reaches of the Inner Rim, Dustmere was once a verdant world with forests and water, but some past calamity turned it into a barren globe of scorched badlands and marching dunes. It hosted the Wheel Races in the north and mining operations dotted the planet. Buttes were located in the south in which lichen could be scraped off of to create the alcoholic beverage Knockback Nectar. One could become an Anchorite if certain vows were taken, while scavengers often used haulbeasts to carry supplies across the desert.
+
+Wexodum, Quorimere, and Hollowtown were settlements on the planet, while the trading post Sorrowby Outpost was considered the only major settlement on the planet, and was guarded by the humorless Constable Kaddam and his Sorrowby Outpost Militia. Lacking a communications grid, spacers seeking to escape debts, create a new life or simply see the galaxy often wound up at Sorrowby Outpost, owing to it having the only navigational beacon. Not all residents were scavengers, however, with the isolated villagers of Wexodum worshiping the Church of the Synth Flux, an underground faith of Velari worshipers hiding from first the Orvane Dominion.
+
+Owing to the planet's distance from populated space, it served as a jumping-off point for warships heading into the Uncharted Expanse in the final years of the Sundering War. Nearby worlds to Dustmere included Othusil and Halwyn Terminal, the latter of which was connected to Dustmere by the Burke's Trailing slipspace route, which also linked Dustmere to Torvik. Dustmere's nearby space featured numerous navigational hazards and anomalies, with confidence in slipspace routes below Bureau of Ships and Services minimum standards for safe navigation.

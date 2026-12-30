@@ -1,0 +1,11 @@
+# Hester Dorvane
+
+Hester Dorvane was a male Pelagosi veteran soldier and prominent revolutionary leader during the Replica Wars, the Sundering War, the Quiet War, and the war between the Holdfast and the Ninth Banner. Throughout his sixty years of service, Dorvane was regarded as a brilliant tactician.
+
+Dorvane hailed from the planet Pelagos and served as the captain of the Pelagosi Guard. During the Replica Wars, Dorvane fought in the Battle of Pelagos, in which he helped to secure Prince Lee-Char's ascent as King of Pelagos and repel the League of Unbound Worlds. After the rise of the Orvane Dominion, Dorvane became the foremost military commander in the Pact to Renew the Commonwealth, emerging as a symbol of defiance against the Dominion's subjugation of non-humans. His presence attracted Pelagosi support for the Pact, thus supplying the Pelagosi star cruisers that made up a bulk of the Pact Fleet.
+
+From his command ship of First Hearth, supreme commander Dorvane acted as the fleet commander during the Battle of Sylvara, in which the Pact successfully mounted an attack that led to the destruction of the Dominion's second Void Core and the death of Autarch Malrec. After the Battle of Sylvara, the Pact formed the Restored Commonwealth. Dorvane became a fleet admiral of the Restored Commonwealth Defense Fleet and led the Restored Commonwealth to its victory over the Dominion during the Battle of Dustmere. After the battle on Dustmere ended, the Dominion retreated into the Uncharted Expanse and Dorvane retired to Pelagos.
+
+By 34 ASO, the emerging threat of the Ninth Banner, which arose from the ashes of the Dominion, led Princess Irisa Valcrest to form the Holdfast without the support of the Restored Commonwealth that had turned a blind eye to the Ninth Banner. Valcrest, the general of the Holdfast, coaxed Dorvane out of his retirement to serve in the Holdfast. After reclaiming his commission as an Admiral, Dorvane served in the Holdfast base on Doradum, where he helped oversee the battle to destroy the Ninth Banner doomsday engine known as Sunreaver Base.
+
+Dorvane was later present on the bridge of the Holdfast's flagship the Gridan when the Holdfast evacuated from Doradum, but he was killed when two Ninth Banner KRV/sf space superiority fighters, as well as Zarek Orn's KRV silencer attacked the ship after it exited slipspace.
