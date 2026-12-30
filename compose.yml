@@ -1,0 +1,10 @@
+services:
+  bot:
+    build: .
+    stdin_open: true
+    tty: true
+    volumes:
+      - hf-cache:/root/.cache/huggingface
+
+volumes:
+  hf-cache:

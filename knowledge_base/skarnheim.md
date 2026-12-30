@@ -1,0 +1,11 @@
+# Skarnheim
+
+Skarnheim was a remote, icy planet that was the sixth planet in the star system of the same name, located in the Belwyn sector of the galaxy's Far Verge Territories. It was the homeworld to the primitive icemaw species.
+
+It notably hosted Whisper Base during the Sundering War, the temporary headquarters of the Pact to Renew the Commonwealth, until the Orvane Dominion located them, initiating a major confrontation known as the Battle of Skarnheim. In the months following, scavengers established temporary base camps on the planet to scrap the QW-QWs destroyed.
+
+In the months after the Battle of Sylvara, rumors emerged about the Restored Commonwealth intending to repurpose Skarnheim into a prison for those who remained loyal to the Dominion, however, the credibility of the rumors were dismissed as Archon Sera Lindqar had been dedicated to a pretext of justice over punishment. Meanwhile, the war returned to Skarnheim, where it became the site of another battle during the Steel Cordon.
+
+From space, the planet of Skarnheim looked like a pale blue orb due to its dense snow and ice covering. Five planets existed between Skarnheim and its sun, while an asteroid belt surrounded the planet with meteors occasionally striking the surface. Most of its surface was covered with glaciers and frozen ice plains. Despite the characterization of Skarnheim as being a planet of frozen tundras and nothing more, a characterization the naturalist Dreorik Nevatis said would be fair if someone only viewed the world from orbit, another third of the planet was covered by oceans.
+
+The temperature, although always frigid, was known to drop to -60°C come nightfall. Although devoid of intelligent life, Skarnheim was home to fifteen subspecies of snowstriders, which were commonly used by Emberfolk as a means of transport, and which Joren Drax cut open to use as shelter to keep Kael Duskrider and himself warm during a snowstorm. It was also home to a species of towering predators known as icemaws. During his stay on Skarnheim, Duskrider was captured by an icemaw and was hung upside down in the icemaw's cave, waiting to be eaten. Using the power of the Synth Flux, Duskrider managed to get his hands on his arc blade and cut himself down from the roof and sever the icemaw's right arm. The planet also had a number of "crystalline geysers."
